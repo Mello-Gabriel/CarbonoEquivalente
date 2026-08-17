@@ -1,0 +1,146 @@
+- generic [ref=e3]:
+  - complementary [ref=e4]:
+    - generic [ref=e6]:
+      - img [ref=e7]
+      - generic [ref=e11]: GEE Suzano
+    - navigation [ref=e12]:
+      - link "Dashboard" [ref=e13] [cursor=pointer]:
+        - /url: /
+        - img [ref=e15]
+        - generic [ref=e20]: Dashboard
+      - generic [ref=e21]:
+        - button "Área de Gestão" [ref=e22]:
+          - generic [ref=e23]:
+            - img [ref=e24]
+            - generic [ref=e27]: Área de Gestão
+          - img [ref=e28]
+        - generic [ref=e30]:
+          - generic [ref=e31]: Categorias
+          - link "Escopos" [ref=e32] [cursor=pointer]:
+            - /url: /scopes
+            - img [ref=e34]
+            - generic [ref=e37]: Escopos
+          - link "Categorias" [ref=e38] [cursor=pointer]:
+            - /url: /categories
+            - img [ref=e40]
+            - generic [ref=e43]: Categorias
+          - generic [ref=e44]: Business
+          - link "Tipos de Unidade" [ref=e45] [cursor=pointer]:
+            - /url: /bu-types
+            - img [ref=e47]
+            - generic [ref=e49]: Tipos de Unidade
+          - link "Unidades de Negócio" [ref=e50] [cursor=pointer]:
+            - /url: /business-units
+            - img [ref=e52]
+            - generic [ref=e56]: Unidades de Negócio
+          - generic [ref=e57]: Activities
+          - link "Áreas" [ref=e58] [cursor=pointer]:
+            - /url: /areas
+            - img [ref=e60]
+            - generic [ref=e62]: Áreas
+          - link "Atividades" [ref=e63] [cursor=pointer]:
+            - /url: /activities
+            - img [ref=e65]
+            - generic [ref=e67]: Atividades
+          - generic [ref=e68]: Equipments
+          - link "Tecnologias" [ref=e69] [cursor=pointer]:
+            - /url: /technologies
+            - img [ref=e71]
+            - generic [ref=e74]: Tecnologias
+          - link "Tipos de Equip." [ref=e75] [cursor=pointer]:
+            - /url: /equipment-types
+            - img [ref=e77]
+            - generic [ref=e79]: Tipos de Equip.
+          - link "Equipamentos" [ref=e80] [cursor=pointer]:
+            - /url: /equipment
+            - img [ref=e82]
+            - generic [ref=e86]: Equipamentos
+          - generic [ref=e87]: Fuels/Precursors
+          - link "Combustíveis" [ref=e88] [cursor=pointer]:
+            - /url: /fuels
+            - img [ref=e90]
+            - generic [ref=e92]: Combustíveis
+          - generic [ref=e93]: Emissions config
+          - link "Definições de Gás" [ref=e94] [cursor=pointer]:
+            - /url: /gas-definitions
+            - img [ref=e96]
+            - generic [ref=e98]: Definições de Gás
+          - link "Fontes de Fatores" [ref=e99] [cursor=pointer]:
+            - /url: /ef-categories
+            - img [ref=e101]
+            - generic [ref=e103]: Fontes de Fatores
+          - link "Fatores de Emissão" [ref=e104] [cursor=pointer]:
+            - /url: /factors
+            - img [ref=e106]
+            - generic [ref=e110]: Fatores de Emissão
+          - link "GWP" [ref=e111] [cursor=pointer]:
+            - /url: /gwp
+            - img [ref=e113]
+            - generic [ref=e115]: GWP
+      - generic [ref=e116]:
+        - button "Indicators management" [ref=e117]:
+          - generic [ref=e118]:
+            - img [ref=e119]
+            - generic [ref=e123]: Indicators management
+          - img [ref=e124]
+        - generic [ref=e126]:
+          - link "Indicador (1)" [ref=e127] [cursor=pointer]:
+            - /url: /indicators
+            - img [ref=e129]
+            - generic [ref=e133]: Indicador (1)
+          - link "Indicador (2)" [ref=e134] [cursor=pointer]:
+            - /url: /indicators2
+            - img [ref=e136]
+            - generic [ref=e146]: Indicador (2)
+          - link "Associações de Fator" [ref=e147] [cursor=pointer]:
+            - /url: /indicator-factors
+            - img [ref=e149]
+            - generic [ref=e152]: Associações de Fator
+      - generic [ref=e153]:
+        - button "Área de preenchimento" [ref=e154]:
+          - generic [ref=e155]:
+            - img [ref=e156]
+            - generic [ref=e159]: Área de preenchimento
+          - img [ref=e160]
+        - link "Preenchimento (Records)" [ref=e163] [cursor=pointer]:
+          - /url: /records
+          - img [ref=e165]
+          - generic [ref=e167]: Preenchimento (Records)
+      - generic [ref=e168]:
+        - button "Alertas e Auditoria" [ref=e169]:
+          - generic [ref=e170]:
+            - img [ref=e171]
+            - generic [ref=e174]: Alertas e Auditoria
+          - img [ref=e175]
+        - link "Central de Alertas" [ref=e178] [cursor=pointer]:
+          - /url: /alerts
+          - img [ref=e180]
+          - generic [ref=e182]: Central de Alertas
+  - generic [ref=e183]:
+    - banner [ref=e184]:
+      - generic [ref=e185]:
+        - button [ref=e186]:
+          - img [ref=e187]
+        - generic [ref=e188]:
+          - img [ref=e189]
+          - textbox "Pesquisar..." [ref=e192]
+      - generic [ref=e193]:
+        - generic [ref=e194]:
+          - paragraph [ref=e195]: Admin GEE
+          - paragraph [ref=e196]: Administrador
+        - img [ref=e198]
+    - main [ref=e201]:
+      - generic [ref=e202]:
+        - generic [ref=e203]:
+          - heading "Dashboard GEE" [level=1] [ref=e204]
+          - paragraph [ref=e205]: Visão geral do inventário e alertas de saúde dos dados.
+        - generic [ref=e206]:
+          - generic [ref=e207]:
+            - 'heading "Alertas: GWP Faltando" [level=3] [ref=e208]'
+            - paragraph [ref=e209]: "0"
+          - generic [ref=e210]:
+            - heading "Indicadores sem Fator" [level=3] [ref=e211]
+            - paragraph [ref=e212]: "0"
+          - generic [ref=e213]:
+            - heading "Cálculos Pendentes" [level=3] [ref=e214]
+            - paragraph [ref=e215]: "0"
